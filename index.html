@@ -1,10 +1,27 @@
 <!doctype html>
-<html lang="en">
+<html lang="ms">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SPM-s</title>
-  </head>
+    <title>SPM-S | Penjana Slip Keputusan SPM</title>
+  <link rel="icon" type="image/svg+xml" href="./logo.svg">
+  <meta name="theme-color" content="#17365f">
+  <meta name="description" content="Enter sample SPM grades, preview a results slip and explore an indicative UPU eligibility report. This is an independent educational tool. Its output has no official status.">
+  <style>
+    /* Keyboard, touch and reading contrast */
+    :focus-visible {outline:3px solid #ffc45b;outline-offset:3px;box-shadow:0 0 0 4px #17365f}
+    ::selection {background:#17365f;color:#ffc45b}
+    :where(button:not(:disabled),select,summary) {cursor:pointer}
+    :where(a,button,input,textarea,select) {scroll-margin-block:5rem}
+    @media (max-width:640px) {input:not([type=range]):not([type=checkbox]):not([type=radio]),textarea,select {font-size: max(16px,1em)}}
+    @media (prefers-reduced-motion:reduce) {
+      html {scroll-behavior:auto!important}
+      :where(button,a,input,nav,details), :where(button,a,nav) * {transition-duration:0s!important}
+      .animate-pulse,.animate-bounce,.animate-fade-rise,.animate-fade-rise-delay,.animate-fade-rise-delay-2 {animation:none!important}
+    }
+    table {font-variant-numeric:tabular-nums} @media(max-width:520px){header h1{font-size:1rem;line-height:1.3}select{min-height:44px}main label{line-height:1.5}} @media print{header button,nav{display:none!important} tr {break-inside:avoid}}
+  </style>
+</head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>

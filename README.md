@@ -1,10 +1,25 @@
+<div align="center">
+<a name="readme-top"></a>
+
+![SPM Results Studio](./cover.png)
+
+<img src="./logo.svg" width="60" height="60" alt="">
+
 # SPM Results Studio
 
 Enter sample SPM grades, preview a results slip and explore an indicative UPU eligibility report. This is an independent educational tool. Its output has no official status.
 
-**Vite · React · TypeScript · Motion**
+[Quick start](#quick-start)  ·  [Walkthrough](#walkthrough)  ·  [Source guide](#source-guide)  ·  [Production build](#production-build)
 
-## Run locally
+[Visit website](https://spm-s.vercel.app/) · [Portfolio](https://ilrksy.com/)
+
+<kbd>Vite</kbd> <kbd>React</kbd> <kbd>TypeScript</kbd> <kbd>Motion</kbd>
+
+</div>
+
+---
+
+## Quick start
 
 Use Node.js 22 and npm from the repository root.
 
@@ -13,9 +28,13 @@ npm ci
 npm run dev
 ```
 
-Open the local URL printed in the terminal. Use fictional candidate information and check the print layout. Confirm actual entry requirements with the relevant institution.
+Open the URL printed in the terminal.
 
-## Where to make changes
+## Walkthrough
+
+Use fictional candidate information and check the print layout. Confirm actual entry requirements with the relevant institution.
+
+## Source guide
 
 | File | Responsibility |
 | :--- | :--- |
@@ -24,4 +43,8 @@ Open the local URL printed in the terminal. Use fictional candidate information 
 | [`src/components/UpuEligibilityCalculator.tsx`](src/components/UpuEligibilityCalculator.tsx) | Eligibility estimates |
 | [`src/utils/upuReportPdf.ts`](src/utils/upuReportPdf.ts) | Report export |
 
+## Production build
+
 Run `npm run build` to generate the production files in `dist/`.
+
+<p align="right"><a href="#readme-top">↑ Back to top</a></p>
