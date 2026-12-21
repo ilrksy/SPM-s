@@ -17,6 +17,23 @@ Enter sample SPM grades, preview a results slip and explore an indicative UPU el
 
 </div>
 
+<!-- tour -->
+## Preview
+
+[![SPM Results Studio](./tour.png)](./sample.mp4)
+
+[Watch the sample video](./sample.mp4) · [Open the full preview](./tour.png)
+
+Local preview with external requests blocked. Remote media and account data may be absent.
+
+### How to use this project
+
+1. Choose the slip or calculator view and use a fictional candidate.
+2. Enter sample subjects and grades, then review the totals.
+3. Inspect the print preview and margins. Generated examples have no official status.
+
+<!-- /tour -->
+
 ---
 
 ## Quick start
