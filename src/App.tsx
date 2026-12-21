@@ -996,7 +996,7 @@ export default function App() {
           <div className="xl:col-span-7 space-y-4">
             
             {/* Preview controls panel */}
-            <div className="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200/80 dark:border-slate-700/80 flex flex-col lg:flex-row justify-between items-center gap-4 shadow-xs">
+            <div className="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200/80 dark:border-slate-700/80 flex flex-col lg:flex-row lg:flex-wrap justify-between items-center gap-4 shadow-xs">
               <div className="flex flex-col sm:flex-row items-center gap-3 w-full lg:w-auto">
                 <div className="flex items-center gap-2 self-start sm:self-auto">
                   <span className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wide">
@@ -1007,7 +1007,7 @@ export default function App() {
                   </span>
                 </div>
                 {/* Predefined quick zoom buttons */}
-                <div className="flex gap-1 self-start sm:self-auto">
+                <div className="flex flex-wrap gap-1 self-start sm:self-auto">
                   <button
                     type="button"
                     onClick={() => setZoomScale(0.40)}
